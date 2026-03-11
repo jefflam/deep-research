@@ -1,0 +1,12 @@
+- Singapore is a city-state and island country in Southeast Asia, located at the southern tip of the Malay Peninsula.
+- The national language of Singapore is Malay, but English, Mandarin, and Tamil are also official languages.
+- Singapore is known as the "Lion City," which is what the name "Singapura" means in Sanskrit.
+- The country was founded as a British trading colony in 1819 by Sir Stamford Raffles.
+- Singapore gained independence from Malaysia on August 9, 1965, and celebrates National Day on this date.
+- The Singaporean currency is the Singapore Dollar (SGD).
+- Changi Airport in Singapore is frequently ranked as one of the best airports in the world.
+- Singapore has strict laws about littering, vandalism, and chewing gum, contributing to its reputation as one of the cleanest cities globally.
+- The city-state's national symbol is the Merlion, a mythical creature with a lion's head and a fish's body.
+- Although small (about 728 km²), Singapore is one of the most densely populated countries in the world.
+- The Singapore Botanic Gardens is a UNESCO World Heritage Site.
+- The iconic Marina Bay Sands hotel has an infinity pool on its rooftop with panoramic city views.
